@@ -1,0 +1,6 @@
+{
+  "name": "IMPERIUM CAR",
+  "description": "Lavagem móvel a domicílio e cuidados automotivos em Arinos, Minas Gerais. Mais de 6 anos de experiência levando praticidade, cuidado e qualidade até você.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
